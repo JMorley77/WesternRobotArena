@@ -1375,7 +1375,7 @@ Transform:
   m_GameObject: {fileID: 271276898}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.9659258, z: -0.2588191, w: 0}
-  m_LocalPosition: {x: -7.6, y: 51.07, z: 79.33}
+  m_LocalPosition: {x: -7.6, y: 45.14, z: 87.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6565,6 +6565,7 @@ GameObject:
   - component: {fileID: 1308048202}
   - component: {fileID: 1308048204}
   - component: {fileID: 1308048203}
+  - component: {fileID: 1308048205}
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -6580,13 +6581,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1308048201}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: -0.264192, y: 0.6997902, z: -0.47477707, w: -0.46377048}
   m_LocalPosition: {x: 0.09716034, y: 0, z: -0.98547935}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 217769351}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 425.44202, y: -826.639, z: 9.782}
 --- !u!114 &1308048203
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6681,6 +6682,28 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!95 &1308048205
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308048201}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7a69e198995f7e64fb459f680525fde9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1310253975
 GameObject:
   m_ObjectHideFlags: 0
