@@ -4533,10 +4533,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalCharacterMover
   playerAnimation: {fileID: -3494378057051362096}
-  moveSpeed: 8
+  moveSpeed: 10
   rotateSpeed: 900
-  walkRatio: 0.6
-  clipNaturalSpeed: 8
+  walkRatio: 0.8
+  clipNaturalSpeed: 10
   currentStamina: 0
   maxStamina: 0
   staminaRegenRate: 2
