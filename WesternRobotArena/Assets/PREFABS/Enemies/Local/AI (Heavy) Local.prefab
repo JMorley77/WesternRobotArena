@@ -162,6 +162,7 @@ GameObject:
   - component: {fileID: 8462128903041248248}
   - component: {fileID: 4506385112540054013}
   - component: {fileID: 5134932499022076893}
+  - component: {fileID: 7415203965669267312}
   m_Layer: 5
   m_Name: Health BG
   m_TagString: Untagged
@@ -241,6 +242,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealthUI
   healthFill: {fileID: 1814561678975915009}
+--- !u!114 &7415203965669267312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5189662606904301875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed26a17e4bb90404f94de0dc8476c21c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealthFaceCamera
 --- !u!1 &5927775274158098565
 GameObject:
   m_ObjectHideFlags: 0
