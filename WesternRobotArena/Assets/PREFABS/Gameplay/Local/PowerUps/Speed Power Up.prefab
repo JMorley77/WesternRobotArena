@@ -140,6 +140,7 @@ GameObject:
   - component: {fileID: 6546180465972586286}
   - component: {fileID: 9086286303760217404}
   - component: {fileID: 106581031201410510}
+  - component: {fileID: 2350390415695548259}
   m_Layer: 0
   m_Name: Horseshoe
   m_TagString: PowerUp
@@ -254,3 +255,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PowerUp
   powerUpData: {fileID: 11400000, guid: 8db1932aa84c0a94faedf0b6395ea6be, type: 2}
+--- !u!114 &2350390415695548259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8310736313014778703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab7a92aa58303846a31360bfcb04f64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PowerUpRotate
+  rotationSpeed: 90

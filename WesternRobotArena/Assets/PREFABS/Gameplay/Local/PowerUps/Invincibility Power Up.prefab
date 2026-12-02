@@ -139,6 +139,7 @@ GameObject:
   - component: {fileID: 259034435338745305}
   - component: {fileID: 3129789082146534505}
   - component: {fileID: 4528094731517765460}
+  - component: {fileID: 1648968885739327921}
   m_Layer: 0
   m_Name: Horseshoe
   m_TagString: PowerUp
@@ -241,3 +242,16 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -8803937527578110353, guid: 676e668982f8ed5469a48e9c2ed3f203, type: 3}
+--- !u!114 &1648968885739327921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4256190674090367899}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab7a92aa58303846a31360bfcb04f64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PowerUpRotate
+  rotationSpeed: 90
