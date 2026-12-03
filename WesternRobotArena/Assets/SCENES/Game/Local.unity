@@ -18485,7 +18485,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sandstorm
   tornado: {fileID: 7051790635625845135}
-  dustParticle: {fileID: 0}
   eventTime: 0
 --- !u!114 &1785781293
 MonoBehaviour:

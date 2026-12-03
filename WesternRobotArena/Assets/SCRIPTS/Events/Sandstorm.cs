@@ -3,7 +3,6 @@ using UnityEngine;
 public class Sandstorm : MonoBehaviour
 {
     [SerializeField] private GameObject tornado;
-    [SerializeField] private GameObject dustParticle;
 
     [SerializeField] private float eventTime;
 
@@ -17,15 +16,11 @@ public class Sandstorm : MonoBehaviour
         if (eventTime >= 120f)
         {
             tornado.SetActive(true);
-            dustParticle.SetActive(true);
-
         }
 
         if (eventTime >= 140f)
         {
             tornado.SetActive(false);
-            dustParticle.SetActive(false);
-
         }
     }
 

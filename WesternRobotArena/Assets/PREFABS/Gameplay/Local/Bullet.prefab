@@ -165,7 +165,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalBullet
   enemyHealth: {fileID: -727611723200096874, guid: 3d51fa42594193a4792b10ffe20794ce, type: 3}
-  speed: 30
+  speed: 40
   lifeTime: 3
   bulletDamage: 20
 --- !u!136 &6192357675989869906
