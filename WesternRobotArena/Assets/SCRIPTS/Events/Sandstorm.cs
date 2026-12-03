@@ -17,7 +17,6 @@ public class Sandstorm : MonoBehaviour
         {
             tornado.SetActive(true);
         }
-
         if (eventTime >= 140f)
         {
             tornado.SetActive(false);
