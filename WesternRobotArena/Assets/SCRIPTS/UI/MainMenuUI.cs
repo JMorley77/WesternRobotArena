@@ -43,6 +43,33 @@ public class MainMenuUI : MonoBehaviour
     }
     #endregion
 
+    #region Restart
+    public void Restart()
+    {
+        ClickSound();
+        Invoke(nameof(LoadRestart), clickSound.length);
+    }
+
+    private void LoadRestart()
+    {
+        SceneManager.LoadScene("Local");
+    }
+    #endregion
+
+    #region Return To Main Menu
+    public void ReturnToMainMenu()
+    {
+        Time.timeScale = 1;
+        ClickSound();
+        Invoke(nameof(LoadMainMenu), clickSound.length);
+    }
+
+    private void LoadMainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
+    }
+    #endregion
+
     public void OpenSettings()
     {
         mainMenuPanel.SetActive(false);
