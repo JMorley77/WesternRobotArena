@@ -6,17 +6,37 @@ using UnityEngine.SceneManagement;
 public class MainMenuUI : MonoBehaviour
 {
     [SerializeField] private GameObject mainMenuPanel;
+    [SerializeField] private GameObject howToPlayPanel;
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject lobbyPanel;
 
     [SerializeField] private AudioClip clickSound;
+
+    public void Start()
+    {
+        mainMenuPanel.SetActive(true);
+        settingsPanel.SetActive(false);
+        lobbyPanel.SetActive(false);
+        howToPlayPanel.SetActive(false);
+    }
+
+    public void OpenHowToPlay()
+    {
+        ClickSound();
+        mainMenuPanel.SetActive(false);
+        settingsPanel.SetActive(false);
+        lobbyPanel.SetActive(false);
+        howToPlayPanel.SetActive(true);
+    }
 
     public void OpenLobby()
     {
         mainMenuPanel.SetActive(false);
         settingsPanel.SetActive(false);
         lobbyPanel.SetActive(true);
+        howToPlayPanel.SetActive(false);
     }
+
     #region HowToPlay
     public void HowToPlay()
     {
@@ -75,13 +95,16 @@ public class MainMenuUI : MonoBehaviour
         mainMenuPanel.SetActive(false);
         settingsPanel.SetActive(true);
         lobbyPanel.SetActive(false);
+        howToPlayPanel.SetActive(false);
     }
 
     public void BackToMainMenu()
     {
+        ClickSound();
         mainMenuPanel.SetActive(true);
         settingsPanel.SetActive(false);
         lobbyPanel.SetActive(false);
+        howToPlayPanel.SetActive(false);
     }
 
     #region Exit Game
