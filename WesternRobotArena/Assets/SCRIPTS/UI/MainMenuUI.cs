@@ -1,4 +1,5 @@
 
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -8,21 +9,39 @@ public class MainMenuUI : MonoBehaviour
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject lobbyPanel;
 
+    [SerializeField] private AudioClip clickSound;
+
     public void OpenLobby()
     {
         mainMenuPanel.SetActive(false);
         settingsPanel.SetActive(false);
         lobbyPanel.SetActive(true);
     }
-
+    #region HowToPlay
     public void HowToPlay()
+    {
+        ClickSound();
+        Invoke(nameof(LoadHowToPlay), clickSound.length);
+    }
+
+    private void LoadHowToPlay()
     {
         SceneManager.LoadScene("HowToPlayScreen");
     }
+    #endregion
+    
+    #region Play Local
     public void PlayLocal()
+    {
+        ClickSound();
+        Invoke(nameof(LoadPlayLocal), clickSound.length);
+    }
+
+    private void LoadPlayLocal()
     {
         SceneManager.LoadScene("Local");
     }
+    #endregion
 
     public void OpenSettings()
     {
@@ -38,9 +57,23 @@ public class MainMenuUI : MonoBehaviour
         lobbyPanel.SetActive(false);
     }
 
+    #region Exit Game
     public void ExitGame()
+    {
+        ClickSound();
+        Invoke(nameof(LoadExitGame), clickSound.length);
+    }
+
+    private void LoadExitGame()
     {
         Application.Quit();
         Debug.Log("Exit game requested.");
+    }
+    #endregion
+
+    // Method to play click sound when a button is clicked
+    public void ClickSound()
+    {
+        AudioSource.PlayClipAtPoint(clickSound, Vector3.zero);
     }
 }
