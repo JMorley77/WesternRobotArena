@@ -82,7 +82,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ChargedSlash
-  m_Speed: 1
+  m_Speed: 2.6
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -2110127778972190436}
@@ -95,7 +95,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -4469183485442372851, guid: fe2c8847e449f904e92b2f3b859554f8, type: 3}
+  m_Motion: {fileID: 7400000, guid: 74eb8f5d3a302fd47a5706e9fffb30d8, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -523,7 +523,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Sword Outward Slash
-  m_Speed: 1
+  m_Speed: 1.4
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: 6980918441191152306}
@@ -943,7 +943,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Sword Inward Slash
-  m_Speed: 1.25
+  m_Speed: 2.89
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: 6327462780471858248}

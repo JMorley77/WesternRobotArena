@@ -1257,8 +1257,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: baf87dc34a3c5ab4e83cc8f154074aa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArenaCamera
-  minZoom: 50
-  screenPadding: 4
+  minZoom: 28
+  screenPadding: 16
   smoothTime: 0.2
   rotationSmoothTime: 5
 --- !u!114 &271276900

@@ -24,13 +24,11 @@ public class LocalPlayerMelee : MonoBehaviour
     [SerializeField] private float chargeStartThreshold = 0.15f;
     [SerializeField] private float fullChargeTime = 1f;
     [SerializeField] private float chargedDamage = 50f;
-    [SerializeField] private SphereCollider chargedMeleeHitbox;
     [SerializeField] private float chargedKnockback = 8f;
     [SerializeField] private float chargedCooldown = 0.9f;
 
     private float nextAttackTime;
     private float chargeStartTime;
-    private float attackCharge;
 
     private bool buttonDown;
     private bool isCharging;
@@ -99,7 +97,6 @@ public class LocalPlayerMelee : MonoBehaviour
     private void PerformQuickAttack()
     {
         chargedAttackActive = false;
-        attackCharge = 0f;
 
         if (isCharging)
         {
@@ -118,7 +115,6 @@ public class LocalPlayerMelee : MonoBehaviour
     private void ReleaseChargedAttack()
     {
         chargedAttackActive = true;
-        attackCharge = 1f;
 
         playerAnimation.ReleaseChargedMelee();
 
@@ -136,31 +132,12 @@ public class LocalPlayerMelee : MonoBehaviour
 
         if (chargedAttackActive)
         {
-            damage = Mathf.Lerp(meleeDamage, chargedDamage, attackCharge);
-            knockback = chargedKnockback * attackCharge;
+            damage = chargedDamage;
+            knockback = chargedKnockback;
         }
 
-        // Normal attacks use the animated weapon position
-        Vector3 attackCenter = meleePoint.position;
-        float attackRadius = meleeRange;
-
-        // Charged attacks optionally use a separate SphereCollider
-        if (chargedAttackActive && chargedMeleeHitbox != null)
-        {
-            attackCenter = chargedMeleeHitbox.transform.TransformPoint(chargedMeleeHitbox.center);
-
-            Vector3 scale = chargedMeleeHitbox.transform.lossyScale;
-
-            float largestScale = Mathf.Max(
-                Mathf.Abs(scale.x),
-                Mathf.Abs(scale.y),
-                Mathf.Abs(scale.z)
-            );
-
-            attackRadius = chargedMeleeHitbox.radius * largestScale;
-        }
-
-        Collider[] hits = Physics.OverlapSphere( attackCenter, attackRadius, ~0, QueryTriggerInteraction.Collide);
+        // Detect targets around the animated melee point
+        Collider[] hits = Physics.OverlapSphere(meleePoint.position, meleeRange, ~0, QueryTriggerInteraction.Collide);
 
         // Prevent multiple hits on characters with multiple colliders
         HashSet<GameObject> damagedTargets = new HashSet<GameObject>();
