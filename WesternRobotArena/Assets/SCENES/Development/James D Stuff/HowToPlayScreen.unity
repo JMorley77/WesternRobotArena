@@ -931,9 +931,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f758a41d2d4da164b95e901832d919a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuUI
-  mainMenuPanel: {fileID: 0}
+  mainMenuPanel: {fileID: 379321275}
   settingsPanel: {fileID: 0}
   lobbyPanel: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: f46a7a40d9926ab4aa7032217b6025b0, type: 3}
 --- !u!4 &1268473703
 Transform:
   m_ObjectHideFlags: 0
