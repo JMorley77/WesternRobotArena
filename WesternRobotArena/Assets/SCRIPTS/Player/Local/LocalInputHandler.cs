@@ -13,6 +13,9 @@ public class LocalInputHandler : MonoBehaviour
 
     public bool ShootHeld { get; private set; }
     public bool ShootPressed { get; private set; }
+
+    public bool ShootReleased { get; private set; }
+
     public bool SwitchWeaponPressed { get; private set; }
 
     public bool UsingKeyboardMouse { get; private set; }
@@ -66,6 +69,7 @@ public class LocalInputHandler : MonoBehaviour
 
         ShootHeld = shootAction.IsPressed();
         ShootPressed = shootAction.WasPressedThisFrame();
+        ShootReleased = shootAction.WasReleasedThisFrame();
         SwitchWeaponPressed = switchWeaponAction.WasPressedThisFrame();
         InteractPressed = interactAction.WasPressedThisFrame();
         PausePressed = pauseAction.WasPressedThisFrame();

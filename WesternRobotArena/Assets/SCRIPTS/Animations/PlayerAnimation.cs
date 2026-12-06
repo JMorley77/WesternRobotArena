@@ -73,6 +73,24 @@ public class PlayerAnimation : MonoBehaviour
         animator.SetTrigger(swordAttackAnimation);
     }
 
+    public void StartMeleeCharge()
+    {
+        animator.ResetTrigger("ReleaseChargedMelee");
+        animator.SetTrigger("StartMeleeCharge");
+    }
+
+    public void ReleaseChargedMelee()
+    {
+        animator.ResetTrigger("StartMeleeCharge");
+        animator.SetTrigger("ReleaseChargedMelee");
+    }
+
+    public void ReleaseQuickMelee()
+    {
+        animator.ResetTrigger("ReleaseChargedMelee");
+        animator.SetTrigger("ReleaseQuickMelee");
+    }
+
     public void Die()
     {
         animator.SetTrigger(deathAnimation);

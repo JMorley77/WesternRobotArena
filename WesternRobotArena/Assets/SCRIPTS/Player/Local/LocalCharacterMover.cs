@@ -23,6 +23,11 @@ public class LocalCharacterMover : MonoBehaviour
     public float CurrentStamina => currentStamina;
     public float MaxStamina => maxStamina;
 
+    [Header("Knockback")]
+    [SerializeField] private float knockbackDamping = 8f;
+
+    private Vector3 knockbackVelocity;
+
     //[SerializeField] private GameObject[] staminaBars;
 
     private Camera cam;
@@ -123,6 +128,12 @@ public class LocalCharacterMover : MonoBehaviour
 
         transform.position += worldMovement * (moveSpeed * speedRatio * Time.deltaTime);
 
+        // Apply knockback separately from player controlled movement
+        transform.position += knockbackVelocity * Time.deltaTime;
+
+        // Gradually reduce knockback 
+        knockbackVelocity *= Mathf.Exp(-knockbackDamping * Time.deltaTime);
+
         float actualSpeed = moveSpeed * speedRatio * worldMovement.magnitude;
 
 
@@ -199,5 +210,15 @@ public class LocalCharacterMover : MonoBehaviour
 
             transform.rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, rotateSpeed * Time.deltaTime);
         }
+    }
+
+    public void ApplyKnockback(Vector3 direction, float strength)
+    {
+        direction.y = 0f;
+
+        if (direction.sqrMagnitude < 0.001f)
+            return;
+
+        knockbackVelocity += direction.normalized * strength;
     }
 }
