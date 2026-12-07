@@ -11,6 +11,9 @@ public class PowerUpManger : MonoBehaviour
     public LocalPlayerMelee playerMelee;
     public LocalBullet bullet;
 
+    [Header("Power Up Icons")]
+    public PowerUpIcons powerUpIcons;
+
     // Store the original values for speed and damage (melee and shooting)
     private float originalSpeed;
     private float originalMeleeDamage;
@@ -59,6 +62,12 @@ public class PowerUpManger : MonoBehaviour
             {
                 playerMovement.moveSpeed = originalSpeed;
                 isSpeedActive = false;
+
+                // Hide the speed icon
+                if (powerUpIcons != null)
+                {
+                    powerUpIcons.ActivateIcon(PowerUpType.Speed, false);
+                }
             }
         }
 
@@ -71,6 +80,12 @@ public class PowerUpManger : MonoBehaviour
             if (invincibilityTimer <= 0)
             {
                 isInvincibilityActive = false;
+
+                // Hide the invincibility icon
+                if (powerUpIcons != null)
+                {
+                    powerUpIcons.ActivateIcon(PowerUpType.Invincibility, false);
+                }
             }
         }
 
@@ -85,6 +100,12 @@ public class PowerUpManger : MonoBehaviour
                 playerMelee.meleeDamage = originalMeleeDamage;
                 bullet.bulletDamage = originalShootDamage;
                 isDamageActive = false;
+
+                // Hide the damage icon
+                if (powerUpIcons != null)
+                {
+                    powerUpIcons.ActivateIcon(PowerUpType.Damage, false);
+                }
             }
         }
     }
@@ -125,8 +146,16 @@ public class PowerUpManger : MonoBehaviour
 
         // Set the speed timer
         speedTimer = data.durationOfPowerUp;
+
         // Mark the speed power up as active
         isSpeedActive = true;
+
+        // Show the speed icon
+        if (powerUpIcons != null)
+        {
+            powerUpIcons.ActivateIcon(PowerUpType.Speed, true);
+        }
+
         Debug.Log("Speed power-up activated for " + data.durationOfPowerUp + " seconds!");
     }
 
@@ -143,7 +172,19 @@ public class PowerUpManger : MonoBehaviour
             // Activate invincibility for the multiplayer player and set the timer
             multiplayerHealth.Invincibility(data.durationOfPowerUp);
         }
-            
+
+        // Set the invincibility timer
+        invincibilityTimer = data.durationOfPowerUp;
+
+        // Mark the invincibility power up as active
+        isInvincibilityActive = true;
+
+        // Show the invincibility icon
+        if (powerUpIcons != null)
+        {
+            powerUpIcons.ActivateIcon(PowerUpType.Invincibility, true);
+        }
+
         Debug.Log("Invincibility power-up activated for " + data.durationOfPowerUp + " seconds!");
     }
 
@@ -162,8 +203,16 @@ public class PowerUpManger : MonoBehaviour
 
         // Set the damage timer
         damageTimer = data.durationOfPowerUp;
+
         // Mark the damage power up as active
         isDamageActive = true;
+
+        // Show the damage icon
+        if (powerUpIcons != null)
+        {
+            powerUpIcons.ActivateIcon(PowerUpType.Damage, true);
+        }
+
         Debug.Log("Damage power-up activated for " + data.durationOfPowerUp + " seconds!");
     }
 }

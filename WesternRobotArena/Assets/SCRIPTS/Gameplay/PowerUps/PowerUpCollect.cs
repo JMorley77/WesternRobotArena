@@ -63,7 +63,7 @@ public class PowerUpCollect : MonoBehaviour
         powerUpManager.ActivatePowerUp(pickup.powerUpData);
 
         // Remove the power up from the scene
-        Destroy(powerUp);
+        Destroy(pickup.gameObject);
         
         powerUp = null;
         canPickUp = false;

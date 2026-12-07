@@ -255,3 +255,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PowerUpRotate
   rotationSpeed: 90
+  bobHeight: 0.2
