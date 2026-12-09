@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 939746835222865585}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41,7 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1371576527745839506}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7A7A\u7269\u4F53"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73,7 +73,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8785847291564545530}
   - component: {fileID: 4442492484026584673}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u5DE6\u978B\u5B50.002"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -169,7 +169,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8609716957406162002}
   - component: {fileID: 4834851731552979264}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u8EAF\u5E72.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -278,7 +278,7 @@ GameObject:
   m_Component:
   - component: {fileID: 958155358239987831}
   - component: {fileID: 3171686566371460820}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ChargedSlashPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -430,7 +430,7 @@ GameObject:
   - component: {fileID: 1497689643324994399}
   - component: {fileID: 4747552739192304110}
   - component: {fileID: 6449676791220038330}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Spine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -520,7 +520,7 @@ GameObject:
   - component: {fileID: 8422704332354334487}
   - component: {fileID: 3720441043899803327}
   - component: {fileID: 199833120157827953}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -593,7 +593,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7156072920446067721}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandThumb1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -627,7 +627,7 @@ GameObject:
   - component: {fileID: 9066590127319070362}
   - component: {fileID: 3417840698157327472}
   - component: {fileID: 4814305436416276972}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_toe
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -717,7 +717,7 @@ GameObject:
   - component: {fileID: 2670744411936275047}
   - component: {fileID: 5953962883779453838}
   - component: {fileID: 2567543923304441993}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -790,7 +790,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5405675278751346754}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -822,7 +822,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8027904693489265543}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightUpLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -854,7 +854,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1927646396281877625}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7A7A\u7269\u4F53"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -887,7 +887,7 @@ GameObject:
   - component: {fileID: 8404753000152863563}
   - component: {fileID: 5310845201447427750}
   - component: {fileID: 8134735546043805565}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Spine2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -975,7 +975,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8780574453579418621}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftFoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1008,7 +1008,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2098544763727704690}
   - component: {fileID: 6523908659504955145}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u9F3B\u5B50.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1102,7 +1102,7 @@ GameObject:
   - component: {fileID: 3590525430362068931}
   - component: {fileID: 1180337820905607334}
   - component: {fileID: 221322891977266833}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1175,7 +1175,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2563002270730813464}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandRing3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1209,7 +1209,7 @@ GameObject:
   - component: {fileID: 587401801461980160}
   - component: {fileID: 5319365867605622118}
   - component: {fileID: 8509255645489545458}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MeleeChargeIndicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1367,7 +1367,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2029238069661329592}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandIndex1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1399,7 +1399,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2272612003660212733}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightFoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1431,7 +1431,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7874649827736069631}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftToe_End
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1463,7 +1463,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1829960129771291887}
   - component: {fileID: 6678191859935156071}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u5DE6\u624B"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1592,7 +1592,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4729734617337158967}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandIndex2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1625,7 +1625,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7296672977627462315}
   - component: {fileID: 2710350840136946546}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u8170\u5E26.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1722,7 +1722,7 @@ GameObject:
   - component: {fileID: 8839874976360742203}
   - component: {fileID: 1787432157346490045}
   - component: {fileID: 4098185730427977072}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Neck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1812,7 +1812,7 @@ GameObject:
   - component: {fileID: 8053511946121393084}
   - component: {fileID: 6927816053249462833}
   - component: {fileID: 4183801606079999562}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1885,7 +1885,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 960501684914361579}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandPinky3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1918,7 +1918,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8108513084068456248}
   - component: {fileID: 4162475761160929562}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u4E94\u89D2\u661F.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2013,7 +2013,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8935809484465702357}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2049,7 +2049,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3160734670138455927}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandThumb3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2082,7 +2082,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2976406007816225943}
   - component: {fileID: 4381257399877393556}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u8170\u5E26\u6263\u5B50.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2177,7 +2177,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7865054747016392155}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandMiddle2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2209,7 +2209,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2692297788532391816}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2241,7 +2241,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5453507743616426902}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandThumb3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2273,7 +2273,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7251968678832836705}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:HeadTop_End
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2305,7 +2305,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5660973468963374708}
   - component: {fileID: 5336027952882757272}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7EBD\u6263\u4E0B.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2399,7 +2399,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7324513186047507015}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: GunPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2432,7 +2432,7 @@ GameObject:
   - component: {fileID: 4581192885987364118}
   - component: {fileID: 9079497181519272686}
   - component: {fileID: 8212855841222370699}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2505,7 +2505,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 920793766661431662}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2542,7 +2542,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7479968988922658979}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightForeArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2576,7 +2576,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4524163347388983194}
   - component: {fileID: 8176105564897077327}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PowerUpIcons
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2627,7 +2627,7 @@ GameObject:
   - component: {fileID: 6863261651869595856}
   - component: {fileID: 2376558521424464025}
   - component: {fileID: 2294509531590147729}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_shoulder_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2715,7 +2715,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1514298698929111497}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandIndex4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2748,7 +2748,7 @@ GameObject:
   - component: {fileID: 3257531925079280315}
   - component: {fileID: 7976164023066317485}
   - component: {fileID: 6023668659754824766}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u5200\u624B\u67C4"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2841,7 +2841,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 452833935214279773}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandIndex3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2874,7 +2874,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5647000249057608964}
   - component: {fileID: 1887185439821062879}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7EBD\u6263\u4E0A.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2969,7 +2969,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5486784398978739370}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightShoulder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3001,7 +3001,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8819099314465029910}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_grp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3065,7 +3065,7 @@ GameObject:
   - component: {fileID: 9219158634239811175}
   - component: {fileID: 7787842300375361247}
   - component: {fileID: 1124721586738889248}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3166,7 +3166,7 @@ GameObject:
   m_Component:
   - component: {fileID: 68542246344582725}
   - component: {fileID: 4596410223045436557}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u773C\u955C.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3262,7 +3262,7 @@ GameObject:
   - component: {fileID: 347569274285374629}
   - component: {fileID: 6856508756221136474}
   - component: {fileID: 9162953968781867714}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3350,7 +3350,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5245895690200435224}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandThumb1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3382,7 +3382,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5116829379569162219}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandPinky1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3414,7 +3414,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5050039194017117918}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandThumb4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3445,7 +3445,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5888410786231230669}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandThumb2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3478,7 +3478,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8059168784368754407}
   - component: {fileID: 2839717095361334499}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u80E1\u5B50\u53F3.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3570,7 +3570,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8867944385635654434}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3605,7 +3605,7 @@ GameObject:
   - component: {fileID: 4665752804053993563}
   - component: {fileID: 6734111707440747846}
   - component: {fileID: 8774780724107740684}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DamageIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3707,7 +3707,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4907326065000969557}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandRing4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3738,7 +3738,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 516270882693805738}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandMiddle3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3770,7 +3770,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4591856101957536426}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3802,7 +3802,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1737521228108896105}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7A7A\u7269\u4F53"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3835,7 +3835,7 @@ GameObject:
   - component: {fileID: 4062458060707648625}
   - component: {fileID: 5449644852225806868}
   - component: {fileID: 2173706412982408351}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Hips
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3925,7 +3925,7 @@ GameObject:
   - component: {fileID: 5844935184643943351}
   - component: {fileID: 8934485849832385084}
   - component: {fileID: 1740841505282840897}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_hand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4016,7 +4016,7 @@ GameObject:
   - component: {fileID: 3264367939815217012}
   - component: {fileID: 4819636097344839053}
   - component: {fileID: 3083028439757736622}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SpeedIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4118,7 +4118,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8233781032958594442}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandRing4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4149,7 +4149,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 708906296359916821}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandRing2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4182,7 +4182,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4551586374094899772}
   - component: {fileID: 1681835562045598331}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u88E4\u5B50.002"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4285,7 +4285,7 @@ GameObject:
   - component: {fileID: 4805016635343689900}
   - component: {fileID: 5747333324063103291}
   - component: {fileID: 1610102564381185055}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7784\u51C6\u955C"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4378,7 +4378,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7950373267874131739}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandMiddle4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4411,7 +4411,7 @@ GameObject:
   - component: {fileID: 6826188887696657895}
   - component: {fileID: 8223369716271625651}
   - component: {fileID: 1069609377800744902}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4499,7 +4499,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4142492919549869429}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandMiddle1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4533,7 +4533,7 @@ GameObject:
   - component: {fileID: 6562650045344816691}
   - component: {fileID: 5405975521429403963}
   - component: {fileID: 8731267491886900118}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_foot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4623,7 +4623,7 @@ GameObject:
   - component: {fileID: 2169908130077676936}
   - component: {fileID: 1138096632209472271}
   - component: {fileID: 2052809370845209197}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Hand_FK_Right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4711,7 +4711,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8514104581939614633}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:Spine1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4744,7 +4744,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5176435122497695011}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandRing2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4776,7 +4776,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1614011925435909469}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftUpLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4808,7 +4808,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1176360037531514020}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandPinky2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4840,7 +4840,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3615177595293822178}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandPinky4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4888,7 +4888,7 @@ GameObject:
   - component: {fileID: 185212371193490343}
   - component: {fileID: 7149077820510791506}
   - component: {fileID: -3802296687649073108}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: 'sheriff Local '
   m_TagString: TeamBlue
   m_Icon: {fileID: 0}
@@ -5357,7 +5357,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7260218823472055002}
   - component: {fileID: 2539604626286760895}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7709\u6BDB\u5DE6\u8FB9.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5451,7 +5451,7 @@ GameObject:
   - component: {fileID: 412944962634903663}
   - component: {fileID: 5569742989851026979}
   - component: {fileID: 988212948603793185}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_arm_fk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5540,7 +5540,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7649024438698670312}
   - component: {fileID: 8203603086042111476}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u5934\u53D1.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5635,7 +5635,7 @@ GameObject:
   - component: {fileID: 2616067555182916454}
   - component: {fileID: 618365765448662958}
   - component: {fileID: 8922663728931153532}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Canvas (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5740,7 +5740,7 @@ GameObject:
   - component: {fileID: 1742577779815233824}
   - component: {fileID: 761905399600890012}
   - component: {fileID: 8674504467013277903}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Hand_IK_Left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5828,7 +5828,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6045656818064290981}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandPinky3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5860,7 +5860,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4967517408764099806}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sniper rifle 01 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5895,7 +5895,7 @@ GameObject:
   m_Component:
   - component: {fileID: 114901291360246591}
   - component: {fileID: 8653481292500198291}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MeleeWeapon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5952,7 +5952,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8272006965258035948}
   - component: {fileID: 5351501114512615506}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u80E1\u5B50\u5DE6.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6045,7 +6045,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1588102043560269075}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: GunPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6076,7 +6076,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3397970340640278433}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandMiddle2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6108,7 +6108,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4626410354539806741}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandPinky4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6140,7 +6140,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2032751168267786333}
   - component: {fileID: 3891436747445499357}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u8170\u5E26\u6263\u4E00\u5708.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6237,7 +6237,7 @@ GameObject:
   - component: {fileID: 3302084131517965216}
   - component: {fileID: 1514479698034864666}
   - component: {fileID: 6047465645768988680}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_sphere_012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6327,7 +6327,7 @@ GameObject:
   - component: {fileID: 6657275072970603846}
   - component: {fileID: 7208463612808323643}
   - component: {fileID: 9134304237921341532}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_neck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6416,7 +6416,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8075075847608092100}
   - component: {fileID: 3581186490826065306}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7709\u6BDB\u53F3\u8FB9.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6508,7 +6508,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 236577007107308105}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandRing3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6540,7 +6540,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7609461947503432463}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:Neck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6572,7 +6572,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7197745451208292271}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightToe_End
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6603,7 +6603,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2690323042234692294}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandIndex2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6637,7 +6637,7 @@ GameObject:
   - component: {fileID: 5511987324332453921}
   - component: {fileID: 3357519122872657758}
   - component: {fileID: 5565092434711172139}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_circle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6727,7 +6727,7 @@ GameObject:
   - component: {fileID: 2120128232683975357}
   - component: {fileID: 7935137456094624944}
   - component: {fileID: 2220673211406074296}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Hand_FK_Left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6815,7 +6815,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2787425159762842115}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightToeBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6847,7 +6847,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3657300637102549116}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftForeArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6881,7 +6881,7 @@ GameObject:
   - component: {fileID: 1761042646047401328}
   - component: {fileID: 9154096981001559430}
   - component: {fileID: 3724096092342310154}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_thigh_fk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6969,7 +6969,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 396968044934015867}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandRing1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7002,7 +7002,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8561006954997480280}
   - component: {fileID: 6922868345955809682}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u8033\u6735\u53F3.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7095,7 +7095,7 @@ GameObject:
   m_Component:
   - component: {fileID: 405318685554170250}
   - component: {fileID: 6050817418565468789}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u5934.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7196,7 +7196,7 @@ GameObject:
   - component: {fileID: 6470108874495561824}
   - component: {fileID: 4661700671944059925}
   - component: {fileID: 8259932931468941592}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_forearm_fk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7286,7 +7286,7 @@ GameObject:
   - component: {fileID: 614183690467998328}
   - component: {fileID: 4118679704580139217}
   - component: {fileID: 2811626611465987107}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_shoulder_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7374,7 +7374,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7918528629868022111}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: knife 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7407,7 +7407,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4058495111586535800}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandIndex1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7439,7 +7439,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3815425428066398788}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandPinky1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7473,7 +7473,7 @@ GameObject:
   - component: {fileID: 8798165311102753146}
   - component: {fileID: 1671040003568605224}
   - component: {fileID: 3089693015494438146}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_foot_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7561,7 +7561,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4157286027468895330}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandIndex4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7592,7 +7592,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5900406410642973136}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:Spine2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7627,7 +7627,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1980758309502241444}
   - component: {fileID: 8475133957444888212}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u8033\u6735\u5DE6.001"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7721,7 +7721,7 @@ GameObject:
   - component: {fileID: 3497352554072050966}
   - component: {fileID: 5707096995264443770}
   - component: {fileID: 3828761921735653537}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_hips
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7810,7 +7810,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3275610960518078254}
   - component: {fileID: 8090756540721134332}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SlashPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7960,7 +7960,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4627137715403795258}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandMiddle1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7992,7 +7992,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2241718915115344572}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandMiddle4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8024,7 +8024,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6199574129025535796}
   - component: {fileID: 7347082819248848403}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u5DE6\u978B\u5B50.003"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8119,7 +8119,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7218410862522387636}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sniper rifle 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8153,7 +8153,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6680554980491031663}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandThumb2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8187,7 +8187,7 @@ GameObject:
   - component: {fileID: 4466289670212992330}
   - component: {fileID: 4386970777455344808}
   - component: {fileID: 2897479802236301862}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_foot_roll
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8277,7 +8277,7 @@ GameObject:
   - component: {fileID: 7354162992280444247}
   - component: {fileID: 2705645937256712769}
   - component: {fileID: 997724646237199374}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_master
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8365,7 +8365,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1144066004495379286}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandIndex3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8399,7 +8399,7 @@ GameObject:
   - component: {fileID: 7021810713143310844}
   - component: {fileID: 7305377893892623650}
   - component: {fileID: 6425445401874364876}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8475,7 +8475,7 @@ GameObject:
   - component: {fileID: 8587701395180945656}
   - component: {fileID: 3246597258201190347}
   - component: {fileID: 628388584075083029}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: InvincibilityIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8579,7 +8579,7 @@ GameObject:
   - component: {fileID: 4878535099285367434}
   - component: {fileID: 1416875313567828139}
   - component: {fileID: 6891180805351386282}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Hand_IK_Right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8669,7 +8669,7 @@ GameObject:
   - component: {fileID: 5727497549332207365}
   - component: {fileID: 7715298896479468909}
   - component: {fileID: 2488323568789410737}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_calf_fk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8757,7 +8757,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6625424910988358686}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:Hips
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8791,7 +8791,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5103878048466167468}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandRing1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8825,7 +8825,7 @@ GameObject:
   - component: {fileID: 7174579296930139577}
   - component: {fileID: 3340222006895438993}
   - component: {fileID: 2721382903942419217}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_square_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8913,7 +8913,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8895285811275421839}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftShoulder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8947,7 +8947,7 @@ GameObject:
   - component: {fileID: 3159485452960123295}
   - component: {fileID: 8884313948213244472}
   - component: {fileID: 1333285878100984975}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9020,7 +9020,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1928833671810689335}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandMiddle3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9054,7 +9054,7 @@ GameObject:
   - component: {fileID: 3631946822886540379}
   - component: {fileID: 2478447065335139170}
   - component: {fileID: 8333106401495635500}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Hips_Free
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9144,7 +9144,7 @@ GameObject:
   - component: {fileID: 5473049515219622903}
   - component: {fileID: 3250950567325337418}
   - component: {fileID: 8735568065126678956}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_user_Ctrl_Spine1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9232,7 +9232,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5687785831771999273}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:Spine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9266,7 +9266,7 @@ GameObject:
   - component: {fileID: 2593690554806056585}
   - component: {fileID: 2022122510325656265}
   - component: {fileID: 8574560372828905746}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cs_circle_025
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9354,7 +9354,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5761378934413753927}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:RightHandPinky2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9388,7 +9388,7 @@ GameObject:
   - component: {fileID: 22886681730230274}
   - component: {fileID: 5007269152558331957}
   - component: {fileID: 4087360989835861338}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: "\u7784\u51C6\u955C"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9481,7 +9481,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5615421679795516348}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftHandThumb4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9512,7 +9512,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8582771509589196477}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MeleePoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9543,7 +9543,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7628527094323192156}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: mixamorig:LeftToeBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
