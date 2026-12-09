@@ -5880,7 +5880,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1404198781}
   m_Layer: 0
-  m_Name: Hill Spawn Point 2
+  m_Name: Hill Spawn Point
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7045,7 +7045,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1784237348}
   m_Layer: 0
-  m_Name: Hill Spawn Point
+  m_Name: Hill Spawn Point 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7155,11 +7155,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HillSpawnManager
   hillPrefab: {fileID: 727334959920333103, guid: 0c89f8000bdbd5242a72837369bc9db5, type: 3}
   spawnPoints:
-  - {fileID: 1784237348}
   - {fileID: 1404198781}
+  - {fileID: 1784237348}
   - {fileID: 2134909470}
   - {fileID: 1925572389}
   - {fileID: 868307556}
+  startingSpawnPoint: {fileID: 1404198781}
   moveSpeed: 1
   activeTime: 30
   undergroundPos: 7.8
@@ -7861,8 +7862,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1784237348}
   - {fileID: 1404198781}
+  - {fileID: 1784237348}
   - {fileID: 2134909470}
   - {fileID: 1925572389}
   - {fileID: 868307556}
