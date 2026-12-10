@@ -46,8 +46,6 @@ public class ArenaCamera : MonoBehaviour
         if (!players.Contains(player))
         {
             players.Add(player);
-
-            Debug.Log("Camera added player: " + player.name);
         }
     }
 
@@ -56,10 +54,12 @@ public class ArenaCamera : MonoBehaviour
         players.Remove(player);
     }
 
-    private Vector3 GetTargetPosition() // gets the middle point between both players
+    private Vector3 GetTargetPosition() // gets the mid point between both players
     {
         if (players.Count == 1)
+        {
             return players[0].position;
+        }
 
         return (players[0].position + players[1].position) / 2;
     }
@@ -85,7 +85,7 @@ public class ArenaCamera : MonoBehaviour
 
         if (players.Count >= 2)
         {
-            //converts player positions relative to the camera
+            // converts player positions relative to the camera
             var player1Position = transform.InverseTransformPoint(players[0].position);
             var player2Position = transform.InverseTransformPoint(players[1].position);
 
@@ -93,14 +93,16 @@ public class ArenaCamera : MonoBehaviour
 
             var verticalDistance = Mathf.Max(Mathf.Abs(player1Position.y), Mathf.Abs(player2Position.y));
 
-            //accounts for the screen width
+            // accounts for the screen width
             var horizontalZoom = horizontalDistance / cam.aspect;
 
             targetZoom = Mathf.Max(verticalDistance, horizontalZoom);
             targetZoom += screenPadding;
 
             if (targetZoom < minZoom)
+            {
                 targetZoom = minZoom;
+            }
         }
 
         cam.orthographicSize = Mathf.SmoothDamp(cam.orthographicSize, targetZoom, ref zoomVelocity, smoothTime);

@@ -46,8 +46,11 @@ public class LocalCharacterMover : MonoBehaviour
 
         Vector2 raw = input.InputVector;
         Vector3 targetVector = Vector3.ClampMagnitude(new Vector3(raw.x, 0f, raw.y), 1f);
-        if (targetVector.magnitude < 0.1f) 
+
+        if (targetVector.magnitude < 0.1f)
+        {
             targetVector = Vector3.zero;
+        }
 
         Vector3 worldMovement = Quaternion.Euler(0, cam.transform.eulerAngles.y, 0) * targetVector;
 

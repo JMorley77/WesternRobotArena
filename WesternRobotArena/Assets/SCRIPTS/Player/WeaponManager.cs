@@ -51,7 +51,9 @@ public class WeaponManager : NetworkBehaviour
     private void SwitchWeaponRpc()
     {
         if (currentWeapon.Value == WeaponType.Gun)
+        {
             currentWeapon.Value = WeaponType.Melee;
+        }
         else
             currentWeapon.Value = WeaponType.Gun;
     }

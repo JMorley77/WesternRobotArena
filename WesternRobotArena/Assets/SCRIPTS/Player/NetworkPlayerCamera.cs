@@ -13,7 +13,9 @@ public class NetworkPlayerCamera : NetworkBehaviour
     private void Update()
     {
         if (arenaCamera == null)
+        {
             FindCamera();
+        }
     }
 
     private void FindCamera()
@@ -24,12 +26,16 @@ public class NetworkPlayerCamera : NetworkBehaviour
         arenaCamera = Camera.main.GetComponent<ArenaCamera>();
 
         if (arenaCamera != null)
+        {
             arenaCamera.AddPlayer(transform);
+        }
     }
 
     public override void OnNetworkDespawn()
     {
         if (arenaCamera != null)
+        {
             arenaCamera.RemovePlayer(transform);
+        }
     }
 }

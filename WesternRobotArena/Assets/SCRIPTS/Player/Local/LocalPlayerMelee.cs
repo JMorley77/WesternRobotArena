@@ -206,7 +206,6 @@ public class LocalPlayerMelee : MonoBehaviour
                 }
             }
 
-            // Preserve the existing normal melee behaviour
             if (!chargedAttackActive && playerHealth != null)
                 break;
         }
