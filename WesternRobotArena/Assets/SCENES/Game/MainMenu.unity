@@ -3046,10 +3046,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1336572846}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: -461.5, y: -73}
-  m_SizeDelta: {x: 779, y: 837}
+  m_SizeDelta: {x: -1141, y: -243}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1165270841
 MonoBehaviour:
@@ -3101,7 +3101,7 @@ Animator:
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 364308856cdf1dd4a8c12cb5a863a483, type: 2}
   m_CullingMode: 0
-  m_UpdateMode: 0
+  m_UpdateMode: 1
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
@@ -3400,7 +3400,7 @@ Canvas:
   m_RenderMode: 0
   m_Camera: {fileID: 0}
   m_PlaneDistance: 100
-  m_PixelPerfect: 1
+  m_PixelPerfect: 0
   m_ReceivesEvents: 1
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
@@ -4063,10 +4063,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1336572846}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 289, y: -315.7}
-  m_SizeDelta: {x: 431, y: 481}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 289, y: -227}
+  m_SizeDelta: {x: -1489, y: -599}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1415434711
 MonoBehaviour:
@@ -4118,7 +4118,7 @@ Animator:
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 7a3591de4f47f1c43b6e7aa163a6e69a, type: 2}
   m_CullingMode: 0
-  m_UpdateMode: 0
+  m_UpdateMode: 1
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
