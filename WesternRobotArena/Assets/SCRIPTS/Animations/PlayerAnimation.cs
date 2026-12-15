@@ -55,6 +55,7 @@ public class PlayerAnimation : MonoBehaviour
 
     public void Pickup()
     {
+        // Trigger the pick up animation when the player collects a power up
         animator.SetTrigger(pickupAnimation);
     }
 

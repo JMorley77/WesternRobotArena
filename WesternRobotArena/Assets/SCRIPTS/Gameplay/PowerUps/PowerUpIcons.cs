@@ -13,6 +13,7 @@ public class PowerUpIcons : MonoBehaviour
     // Activate the corresponding icon based on the power up type and whether it is active or not
     public void ActivateIcon(PowerUpType type, bool isActive)
     {
+        // Check which type of power up is being activated or deactivated
         switch (type)
         {
             case PowerUpType.Speed:

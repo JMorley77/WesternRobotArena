@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3003360606032502707}
   - component: {fileID: 498949534731657559}
   - component: {fileID: 852743718289411754}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: "\u67F1\u4F53"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 6139832380956178806}
   - component: {fileID: 2107933020575863829}
   - component: {fileID: 6192357675989869906}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}

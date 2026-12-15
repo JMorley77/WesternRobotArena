@@ -20,12 +20,16 @@ public class LocalInputHandler : MonoBehaviour
 
     public bool UsingKeyboardMouse { get; private set; }
 
+    // Tracks whether the interact button has been pressed
     public bool InteractPressed { get; private set; }
 
+    // Tracks whether the pause button has been pressed
     public bool PausePressed { get; private set; }
 
+    // Tracks whether the reload button has been pressed
     public bool ReloadPressed { get; private set; }
 
+    // Tracks whether the sprint button has been pressed
     public bool SprintHeld { get; private set; }
 
     private PlayerInput playerInput;
@@ -38,12 +42,16 @@ public class LocalInputHandler : MonoBehaviour
 
     private InputAction switchWeaponAction;
 
+    // Reference to the interact input action from input system
     private InputAction interactAction;
 
+    // Reference to the pause input action from input system
     private InputAction pauseAction;
 
+    // Reference to the reload input action from input system
     private InputAction reloadAction;
 
+    // Reference to the sprint input action from input system
     private InputAction sprintAction;
 
     private void Awake()
@@ -55,6 +63,8 @@ public class LocalInputHandler : MonoBehaviour
         pointAction = playerInput.actions["Point (Mouse Aim)"];
         shootAction = playerInput.actions["Shoot"];
         switchWeaponAction = playerInput.actions["SwitchWeapon"];
+
+        // Get the interact, pause, reload, and sprint actions from players input action asset
         interactAction = playerInput.actions["Interact"];
         pauseAction = playerInput.actions["Pause"];
         reloadAction = playerInput.actions["Reload"];
@@ -71,6 +81,8 @@ public class LocalInputHandler : MonoBehaviour
         ShootPressed = shootAction.WasPressedThisFrame();
         ShootReleased = shootAction.WasReleasedThisFrame();
         SwitchWeaponPressed = switchWeaponAction.WasPressedThisFrame();
+
+        // Check if the interact, pause, reload, and sprint buttons were pressed
         InteractPressed = interactAction.WasPressedThisFrame();
         PausePressed = pauseAction.WasPressedThisFrame();
         ReloadPressed = reloadAction.WasPressedThisFrame();

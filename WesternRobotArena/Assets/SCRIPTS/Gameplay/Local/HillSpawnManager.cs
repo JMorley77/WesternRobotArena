@@ -7,6 +7,7 @@ public class HillSpawnManager : MonoBehaviour
     [Header("Hill")]
     [SerializeField] private GameObject hillPrefab;
     [SerializeField] private Transform[] spawnPoints;
+    [SerializeField] private Transform startingSpawnPoint;
 
     [Header("Timing")]
     [SerializeField] private float moveSpeed = 2;
@@ -20,6 +21,7 @@ public class HillSpawnManager : MonoBehaviour
     private float timer;
     private bool isRaising = true;
     private bool isLowering = false;
+    private bool isFirstSpawn = true;
     private Vector3 targetPos;
 
     private void Start()
@@ -63,28 +65,31 @@ public class HillSpawnManager : MonoBehaviour
                 // Start lowering the hill
                 isLowering = true;
 
-                targetPos = currentSpawn.position -
-                                 Vector3.up * undergroundPos;
+                targetPos = currentSpawn.position - Vector3.up * undergroundPos;
             }
         }
     }
 
     void SpawnHill()
     {
-        // Pick a random spawn point
-        int randomIndex = Random.Range(0, spawnPoints.Length);
-        currentSpawn = spawnPoints[randomIndex];
+        if (isFirstSpawn)
+        {
+            // Use a specific spawn point for the first spawn
+            currentSpawn = startingSpawnPoint;
+            isFirstSpawn = false;
+        }
+        else
+        {
+            // Pick a random spawn point
+            int randomIndex = Random.Range(0, spawnPoints.Length);
+            currentSpawn = spawnPoints[randomIndex];
+        }
 
         // Calculate underground position
-        Vector3 undergroundPosition = currentSpawn.position -
-                                      Vector3.up * undergroundPos;
+        Vector3 undergroundPosition = currentSpawn.position - Vector3.up * undergroundPos;
 
         // Instantiate the hill underground
-        hill = Instantiate(
-            hillPrefab,
-            undergroundPosition,
-            currentSpawn.rotation
-        );
+        hill = Instantiate(hillPrefab, undergroundPosition, currentSpawn.rotation);
 
         // Set the target to ground level
         targetPos = currentSpawn.position;

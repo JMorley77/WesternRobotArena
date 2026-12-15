@@ -37,11 +37,11 @@ public class FallRespawn : MonoBehaviour
     {
         Transform spawnPoint = null;
 
-        if (player.CompareTag("TeamBlue"))
+        if (player.CompareTag("TeamRed"))
         {
             spawnPoint = outlawSpawnPoint;
         }
-        else if (player.CompareTag("TeamRed"))
+        else if (player.CompareTag("TeamBlue"))
         {
             spawnPoint = sheriffSpawnPoint;
         }

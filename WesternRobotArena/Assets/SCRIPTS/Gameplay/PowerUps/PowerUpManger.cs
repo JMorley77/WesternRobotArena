@@ -2,8 +2,6 @@ using UnityEngine;
 
 public class PowerUpManger : MonoBehaviour
 {
-    public float timeDuration = 10;
-
     [Header("References")]
     public LocalCharacterMover playerMovement;
     public PlayerHealthLocal localHealth;
@@ -29,6 +27,9 @@ public class PowerUpManger : MonoBehaviour
     private bool isInvincibilityActive;
     private bool isDamageActive;
 
+    // Default duration used for power up effects
+    public float timeDuration = 10;
+
     public void Start()
     {
         // Store the original movement speed
@@ -52,9 +53,10 @@ public class PowerUpManger : MonoBehaviour
 
     void Update()
     {
-        // Speed timer
+        // Speed timer. Runs while the speed power up is active
         if (isSpeedActive)
         {
+            // Decrease the speed power up timer over time
             speedTimer -= Time.deltaTime;
 
             // If the timer has run out, reset the players speed
@@ -63,7 +65,7 @@ public class PowerUpManger : MonoBehaviour
                 playerMovement.moveSpeed = originalSpeed;
                 isSpeedActive = false;
 
-                // Hide the speed icon
+                // Hide the speed icon when effect has finished
                 if (powerUpIcons != null)
                 {
                     powerUpIcons.ActivateIcon(PowerUpType.Speed, false);
@@ -71,17 +73,18 @@ public class PowerUpManger : MonoBehaviour
             }
         }
 
-        // Invincibility timer
+        // Invincibility timer. Runs while the invincibility power up is active
         if (isInvincibilityActive)
         {
+            // Decrease the invincibility power up timer over time
             invincibilityTimer -= Time.deltaTime;
 
-            // If the timer has run out, deactivate the invincibility
+            // If the timer has run out, deactivate the invincibility power up
             if (invincibilityTimer <= 0)
             {
                 isInvincibilityActive = false;
 
-                // Hide the invincibility icon
+                // Hide the invincibility icon when effect has finished
                 if (powerUpIcons != null)
                 {
                     powerUpIcons.ActivateIcon(PowerUpType.Invincibility, false);
@@ -89,19 +92,20 @@ public class PowerUpManger : MonoBehaviour
             }
         }
 
-        // Damage timer
+        // Damage timer. Runs while the damage power up is active
         if (isDamageActive)
         {
+            // Decrease the damage power up timer over time
             damageTimer -= Time.deltaTime;
 
-            // If the timer has run out, reset the players damage
+            // If the timer has run out, restore the players damage
             if (damageTimer <= 0)
             {
                 playerMelee.meleeDamage = originalMeleeDamage;
                 bullet.bulletDamage = originalShootDamage;
                 isDamageActive = false;
 
-                // Hide the damage icon
+                // Hide the damage icon when effect has finished
                 if (powerUpIcons != null)
                 {
                     powerUpIcons.ActivateIcon(PowerUpType.Damage, false);
@@ -112,7 +116,7 @@ public class PowerUpManger : MonoBehaviour
 
     public void ActivatePowerUp(PowerUpData data)
     {
-        // Make sure the data exists
+        // Check that valid power up data has been provided
         if (data == null)
         {
             return;
@@ -135,7 +139,7 @@ public class PowerUpManger : MonoBehaviour
 
     private void Speed(PowerUpData data)
     {
-        // If the speed power up is already active, don't reset the original speed
+        // If the speed power up is already active, store the current speed values
         if (!isSpeedActive)
         {
             originalSpeed = playerMovement.moveSpeed;
@@ -161,15 +165,15 @@ public class PowerUpManger : MonoBehaviour
 
     private void Invincibility(PowerUpData data)
     {
+        // Activate invincibility for the local player and set the timer
         if (localHealth != null)
         {
-            // Activate invincibility for the local player and set the timer
             localHealth.Invincibility(data.durationOfPowerUp);
         }
-            
+
+        // Activate invincibility for the multiplayer player and set the timer
         if (multiplayerHealth != null)
         {
-            // Activate invincibility for the multiplayer player and set the timer
             multiplayerHealth.Invincibility(data.durationOfPowerUp);
         }
 
@@ -190,7 +194,7 @@ public class PowerUpManger : MonoBehaviour
 
     private void Damage(PowerUpData data)
     {
-        // If the damage power up is already active, don't reset the original damage values
+        // If the damage power up is already active, store the current damage values
         if (!isDamageActive)
         {
             originalMeleeDamage = playerMelee.meleeDamage;

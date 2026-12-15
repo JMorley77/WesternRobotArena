@@ -31,7 +31,9 @@ public class PlayerHealthLocal : MonoBehaviour
     public event Action<PlayerHealthLocal> OnPlayerDied;
 
     [Header("Invincibility")]
+    // Track if the player is currently invincible
     private bool isInvincible;
+    // Store how much invinvibility time the player has remaining
     private float invincibilityTimer;
 
     private void Start()
@@ -44,11 +46,16 @@ public class PlayerHealthLocal : MonoBehaviour
 
     void Update()
     {
+        // Check if the player is currently invincible
         if (isInvincible)
+        {
             return;
+        }
 
+        // Decrease the invincibility timer over time
         invincibilityTimer -= Time.deltaTime;
 
+        // Disable the invincibility when the timer reaches zero
         if (invincibilityTimer <= 0)
         {
             isInvincible = false;
@@ -60,14 +67,18 @@ public class PlayerHealthLocal : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
+        // Prevent the player from taking any damage while the invincibility is active
         if (isDead || isInvincible || damage <= 0f)
+        {
             return;
+        }
 
         currentHealth -= damage;
         currentHealth = Mathf.Max(currentHealth, 0f);
 
         ShowDamagePopup(damage);
 
+        // Play audio hit sound
         audioSource.PlayOneShot(hitSound);
         Debug.Log(gameObject.name + " Health: " + currentHealth);
 
@@ -85,6 +96,7 @@ public class PlayerHealthLocal : MonoBehaviour
         isDead = true;
         currentHealth = 0f;
         playerAnimation.Die();
+        // Play the death sound
         audioSource.PlayOneShot(deathSound);
         Debug.Log(gameObject.name + " died!");
 
@@ -110,7 +122,9 @@ public class PlayerHealthLocal : MonoBehaviour
 
     public void Invincibility(float duration)
     {
+        // Activate invincibility for the player
         isInvincible = true;
+        // Set the duration of the effect
         invincibilityTimer = duration;
 
         Debug.Log(gameObject.name + " is now invincible for " + duration + " seconds!");
