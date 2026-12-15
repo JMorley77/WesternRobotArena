@@ -8,22 +8,28 @@ public class StaminaBarUI : MonoBehaviour
 
     public void SetPlayer(LocalCharacterMover character)
     {
+        // Assign the players movement component to the stamina bar
         player = character;
-        UpdateHealthBar();
+        // Update the stamina bar 
+        UpdateStaminaBar();
     }
 
     private void Update()
     {
+        // Check if the players movement component is assigned
         if (player != null)
         {
-            UpdateHealthBar();
+            // Continuously update the stamina bar
+            UpdateStaminaBar();
         }
     }
 
-    private void UpdateHealthBar()
+    private void UpdateStaminaBar()
     {
+        // Calculate the percentage of stamina remaining by dividing current stamina by maximum stamina
         float staminaPercentage = player.CurrentStamina / player.MaxStamina;
 
+        // Update the fill amount of the stamina bar
         staminaFill.fillAmount = Mathf.Clamp01(staminaPercentage);
     }
 }

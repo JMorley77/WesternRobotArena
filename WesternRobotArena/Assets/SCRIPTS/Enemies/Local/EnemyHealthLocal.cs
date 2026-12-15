@@ -9,9 +9,11 @@ public class EnemyHealthLocal : MonoBehaviour
     [SerializeField] private LocalGameManager gameManager;
     [SerializeField] private ScoreManagerLocal  scoreManager;
 
+    // Audio clips played when the enemy takes damage or dies
     [Header("Audio")]
     [SerializeField] private AudioClip hitSound;
     [SerializeField] private AudioClip deathSound;
+    // Reference to audio source component
     private AudioSource audioSource;
     private EnemyControllerLocal enemyController;
     public float currentHealth;
@@ -33,6 +35,7 @@ public class EnemyHealthLocal : MonoBehaviour
         maxHealth = enemyStats.maxHealth;
         gameManager = FindFirstObjectByType<LocalGameManager>();
         scoreManager = FindFirstObjectByType<ScoreManagerLocal>();
+        // Get the audio source component attached to the enemy
         audioSource = GetComponent<AudioSource>();
         enemyController = GetComponent<EnemyControllerLocal>();
         currentHealth = enemyStats.maxHealth;
@@ -48,7 +51,7 @@ public class EnemyHealthLocal : MonoBehaviour
 
         currentHealth = Mathf.Max(currentHealth - damage, 0f);
 
-        // Play hit sound
+        // Play hit sound when the enemy takes damage
         audioSource.PlayOneShot(hitSound);
 
         Debug.Log("Enemy Health: " + currentHealth);
@@ -62,7 +65,7 @@ public class EnemyHealthLocal : MonoBehaviour
         if (isDead)
             return;
 
-        // Play death sound
+        // Play death sound effect when the enemy dies
         audioSource.PlayOneShot(deathSound);
 
         isDead = true;
@@ -76,7 +79,7 @@ public class EnemyHealthLocal : MonoBehaviour
             scoreManager.BluePointIncrease(enemyStats.rewardValue);
         else
             scoreManager.RedPointIncrease(enemyStats.rewardValue);
-
+        // Destroy the enemy after the death sound effect has finished playing
         Destroy(gameObject, deathSound.length);
     }
 }

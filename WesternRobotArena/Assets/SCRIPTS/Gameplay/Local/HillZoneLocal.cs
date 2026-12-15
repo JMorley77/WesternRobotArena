@@ -13,15 +13,17 @@ public class HillZoneLocal : MonoBehaviour
     public GameObject yellow;
     public GameObject white;
 
-    // Track players inside the hill
+    // Hashsets to track which players are currently inside the hill and not allow more than one instance of the same player
     private HashSet<Collider> redPlayersInZone = new HashSet<Collider>();
     private HashSet<Collider> bluePlayersInZone = new HashSet<Collider>();
-
+    // Timer to control how often the hill checks for players and rewards points
     private float scoreTimer = 0f;
 
     private void Start()
     {
+        // Find the score manager script
         scoreManager = FindAnyObjectByType<ScoreManagerLocal>();
+        // Find the game manager script
         gameManager = FindAnyObjectByType<LocalGameManager>();
     }
 
@@ -36,10 +38,13 @@ public class HillZoneLocal : MonoBehaviour
         if (gameManager.State != LocalGameManager.GameState.InGame)
             return;
 
+        // Increase the timer
         scoreTimer += Time.deltaTime;
 
+        // Check the hill once every second
         if (scoreTimer >= 1f)
         {
+            // Subtrack a second from the timer and check which team controls the hill
             scoreTimer -= 1f;
             AreaCheck();
         }
@@ -49,15 +54,19 @@ public class HillZoneLocal : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        // Check whether the object entering the hill has a Player health component
         PlayerHealthLocal player = other.GetComponent<PlayerHealthLocal>();
 
+        // Ignore objects that arent players or players who are already dead
         if (player == null || player.IsDead)
         {
             return;
         }
 
+        // Listen for the players death event to remove them from the hill
         player.OnPlayerDied += OnPlayerDeath;
 
+        // Check which team the player belongs to and add them to the correct hashset
         if (other.CompareTag("TeamRed"))
         {
             Debug.Log("Team Red is in the hill zone");
@@ -72,13 +81,16 @@ public class HillZoneLocal : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
+        // Get the players health component
         PlayerHealthLocal player = other.GetComponent<PlayerHealthLocal>();
 
+        // Listen for the players death event when they leave the hill
         if (player != null)
         {
             player.OnPlayerDied -= OnPlayerDeath;
         }
 
+        // Remove the player from there teams hashset
         if (other.CompareTag("TeamRed"))
         {
             Debug.Log("Team Red has exited the hill zone");
@@ -97,9 +109,11 @@ public class HillZoneLocal : MonoBehaviour
 
     private void AreaCheck()
     {
+        // Check whether each team currently has at least one player inside the hill
         bool redTeam = redPlayersInZone.Count > 0;
         bool blueTeam = bluePlayersInZone.Count > 0;
 
+        // If both teams are in the hill, the zone is contested and neither team scores
         if (redTeam && blueTeam)
         {
             Debug.Log("Both teams are contesting the hill!");
@@ -109,6 +123,7 @@ public class HillZoneLocal : MonoBehaviour
             white.SetActive(false);
 
         }
+        // If only red team is inside, they control the hill and earn one point
         else if (redTeam)
         {
             Debug.Log("Team Red is controlling the hill!");
@@ -118,6 +133,7 @@ public class HillZoneLocal : MonoBehaviour
             blue.SetActive(false);
             white.SetActive(false);
         }
+        // If only blue team is inside, they control the hill and earn one point
         else if (blueTeam)
         {
             Debug.Log("Team Blue is controlling the hill!");
@@ -127,6 +143,7 @@ public class HillZoneLocal : MonoBehaviour
             blue.SetActive(true);
             white.SetActive(false);
         }
+        // If neither team is inside the hill, the hill is neutral and no points are awarded
         else if (!blueTeam && !redTeam)
         {
             yellow.SetActive(false);
@@ -142,18 +159,22 @@ public class HillZoneLocal : MonoBehaviour
 
     private void OnPlayerDeath(PlayerHealthLocal player)
     {
+        // Remove the player from the hill when their death event is triggered
         RemovePlayerFromZone(player);
     }
 
     private void RemovePlayerFromZone(PlayerHealthLocal player)
     {
+        // Get the collider belonging to the player whos died
         Collider playerCollider = player.GetComponent<Collider>();
 
+        // Stop if the player doesnt have a collider
         if (playerCollider == null)
         {
             return;
         }
 
+        // Remove the dead player from both hashsets so they cant contribute to controlling the hill
         bluePlayersInZone.Remove(playerCollider);
         redPlayersInZone.Remove(playerCollider);
     }
@@ -162,6 +183,7 @@ public class HillZoneLocal : MonoBehaviour
 
     private void OnDisable()
     {
+        // Clear both hashsets when the script is disabled to prevent old player references from remaining in the hill
         redPlayersInZone.Clear();
         bluePlayersInZone.Clear();
     }

@@ -51,7 +51,7 @@ public class LocalCharacterMover : MonoBehaviour
 
         Vector3 worldMovement = Quaternion.Euler(0, cam.transform.eulerAngles.y, 0) * targetVector;
 
-
+        // Change to input of sprint held so both keyboard and controller inputs are both used
         bool running = input.SprintHeld;
             /*(Keyboard.current != null && Keyboard.current.leftShiftKey.isPressed) ||
             (Gamepad.current != null && Gamepad.current.leftStickButton.isPressed);*/

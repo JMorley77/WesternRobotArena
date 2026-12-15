@@ -24,7 +24,8 @@ public class LocalGameManager : MonoBehaviour
 
     [Header("Camera Settings")]
     [SerializeField] private Camera mainCamera;
-
+    
+    // References to the health bar UI components for each player
     [Header("Health Bar UI")]
     [SerializeField] private HealthBarUI sheriffHB;
     [SerializeField] private HealthBarUI outlawHB;
@@ -130,12 +131,14 @@ public class LocalGameManager : MonoBehaviour
             // Connect the spawned players health to there UI
             PlayerHealthLocal playerHealth = player.GetComponent<PlayerHealthLocal>();
 
+            // Assign the first players health component to their corresponding health bar UI
             if (i == 0)
             {
                 sheriffHB.SetPlayer(playerHealth);
             }
             else
             {
+                // Assign the second player's health component to the Outlaw's health bar
                 outlawHB.SetPlayer(playerHealth);
             }
 
